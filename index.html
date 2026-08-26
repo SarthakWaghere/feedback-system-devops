@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FeedbackHub - Feedback System</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="hero">
+
+        <div class="container">
+
+            <div class="badge">
+                FEEDBACK SYSTEM
+            </div>
+
+            <h1>
+                We Value Your Feedback
+            </h1>
+
+            <p>
+                Tell us about your experience.
+                Your feedback helps us improve.
+            </p>
+
+        </div>
+
+    </header>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="container main-content">
+
+
+        <!-- STATISTICS -->
+        <section class="stats">
+
+            <div class="stat-card">
+                <span id="totalFeedback">0</span>
+                <small>Total Feedback</small>
+            </div>
+
+
+            <div class="stat-card">
+                <span id="averageRating">0.0</span>
+                <small>Average Rating</small>
+            </div>
+
+
+            <div class="stat-card">
+                <span id="fiveStarCount">0</span>
+                <small>5-Star Reviews</small>
+            </div>
+
+        </section>
+
+
+
+        <!-- TWO COLUMN SECTION -->
+        <section class="grid">
+
+
+            <!-- FEEDBACK FORM -->
+            <div class="card">
+
+                <h2>
+                    Submit Feedback
+                </h2>
+
+                <p class="muted">
+                    Please fill in the form below.
+                </p>
+
+
+                <form id="feedbackForm">
+
+                    <!-- NAME -->
+                    <label for="name">
+                        Name
+                    </label>
+
+                    <input
+                        id="name"
+                        type="text"
+                        placeholder="Enter your name"
+                        required
+                    >
+
+
+                    <!-- EMAIL -->
+                    <label for="email">
+                        Email
+                    </label>
+
+                    <input
+                        id="email"
+                        type="email"
+                        placeholder="Enter your email"
+                        required
+                    >
+
+
+                    <!-- CATEGORY -->
+                    <label for="category">
+                        Category
+                    </label>
+
+                    <select id="category" required>
+
+                        <option value="">
+                            Select a category
+                        </option>
+
+                        <option>
+                            Website
+                        </option>
+
+                        <option>
+                            Service
+                        </option>
+
+                        <option>
+                            Support
+                        </option>
+
+                        <option>
+                            Product
+                        </option>
+
+                        <option>
+                            Other
+                        </option>
+
+                    </select>
+
+
+                    <!-- RATING -->
+                    <label>
+                        Rating
+                    </label>
+
+                    <div
+                        class="stars"
+                        id="starPicker"
+                    >
+
+                        <button
+                            type="button"
+                            data-rating="1"
+                        >
+                            ★
+                        </button>
+
+                        <button
+                            type="button"
+                            data-rating="2"
+                        >
+                            ★
+                        </button>
+
+                        <button
+                            type="button"
+                            data-rating="3"
+                        >
+                            ★
+                        </button>
+
+                        <button
+                            type="button"
+                            data-rating="4"
+                        >
+                            ★
+                        </button>
+
+                        <button
+                            type="button"
+                            data-rating="5"
+                        >
+                            ★
+                        </button>
+
+                    </div>
+
+
+                    <input
+                        id="rating"
+                        type="hidden"
+                        value="0"
+                    >
+
+
+                    <!-- COMMENT -->
+                    <label for="comment">
+                        Your Feedback
+                    </label>
+
+                    <textarea
+                        id="comment"
+                        rows="5"
+                        placeholder="Write your feedback..."
+                        required
+                    ></textarea>
+
+
+                    <!-- SUBMIT -->
+                    <button
+                        class="primary-btn"
+                        type="submit"
+                    >
+                        Submit Feedback
+                    </button>
+
+
+                    <p
+                        id="message"
+                        class="message"
+                    ></p>
+
+                </form>
+
+            </div>
+
+
+
+            <!-- FEEDBACK LIST -->
+            <div class="card">
+
+                <div class="section-heading">
+
+                    <div>
+
+                        <h2>
+                            Recent Feedback
+                        </h2>
+
+                        <p class="muted">
+                            Feedback saved in this browser.
+                        </p>
+
+                    </div>
+
+
+                    <button
+                        id="clearAll"
+                        class="danger-btn"
+                        type="button"
+                    >
+                        Clear All
+                    </button>
+
+                </div>
+
+
+                <div
+                    id="feedbackList"
+                    class="feedback-list"
+                >
+
+                    <div class="empty-state">
+
+                        <div class="empty-icon">
+                            💬
+                        </div>
+
+                        <p>
+                            No feedback yet.
+                        </p>
+
+                        <small>
+                            Submit the first review.
+                        </small>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- RATING DISTRIBUTION -->
+        <section class="card rating-section">
+
+            <h2>
+                Rating Distribution
+            </h2>
+
+            <div id="ratingDistribution"></div>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>
+            FeedbackHub |
+            DevOps Project |
+            Terraform + GCP + Docker + Nginx
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
